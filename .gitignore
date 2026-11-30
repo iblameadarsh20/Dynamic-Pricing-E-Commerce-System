@@ -1,15 +1,13 @@
 # Compiled Java bytecode
 *.class
 
-# Package / build archives
+# Package / build archives & dependencies
 *.jar
 *.war
 *.ear
+lib/
 
-# Exception: Keep the MySQL JDBC driver inside lib/ so others can run the project immediately
-!lib/mysql-connector-j-*.jar
-
-# IDE & Editor folders (VS Code, Eclipse, IntelliJ)
+# IDE & Editor folders
 .vscode/
 .settings/
 .project
