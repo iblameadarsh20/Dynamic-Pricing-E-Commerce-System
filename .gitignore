@@ -1,0 +1,26 @@
+# Compiled Java bytecode
+*.class
+
+# Package / build archives
+*.jar
+*.war
+*.ear
+
+# Exception: Keep the MySQL JDBC driver inside lib/ so others can run the project immediately
+!lib/mysql-connector-j-*.jar
+
+# IDE & Editor folders (VS Code, Eclipse, IntelliJ)
+.vscode/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / local database config
+.env
